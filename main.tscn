@@ -1,0 +1,336 @@
+[gd_scene load_steps=48 format=3 uid="uid://ck4kwu7objnm8"]
+
+[ext_resource type="Script" uid="uid://blgf6nwejhwun" path="res://main.gd" id="1_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://ctr83kq5meu1" path="res://yIhN7aG02t-GfaHNmEzD3ciH70UBCBYysBVxCCuMQJ4.webp" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://bhjipgn0yyift" path="res://Job Icons/DPS/Melee/Monk.png" id="2_272bh"]
+[ext_resource type="Texture2D" uid="uid://dxb1s03noplfi" path="res://Job Icons/DPS/Ranged/Bard.png" id="2_w48qg"]
+[ext_resource type="Script" uid="uid://h3oieqai453c" path="res://selection.gd" id="3_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://djjdq2y8n3ikt" path="res://Job Icons/DPS/Melee/Dragoon.png" id="3_5vw27"]
+[ext_resource type="Texture2D" uid="uid://dolc45sifqv7g" path="res://Job Icons/DPS/Ranged/Machinist.png" id="3_vivmo"]
+[ext_resource type="Texture2D" uid="uid://cont8fdawt3rp" path="res://Job Icons/DPS/Ranged/Dancer.png" id="4_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://mgyvjfnk76kw" path="res://Job Icons/DPS/Melee/Ninja.png" id="4_kek77"]
+[ext_resource type="Texture2D" uid="uid://dhwap6eutrmuk" path="res://Job Icons/DPS/Melee/Samurai.png" id="5_4c57u"]
+[ext_resource type="Texture2D" uid="uid://dk0mkyb5yu5o1" path="res://Job Icons/DPS/Melee/Reaper.png" id="6_efxa6"]
+[ext_resource type="Texture2D" uid="uid://csvkvfolrwi44" path="res://Job Icons/DPS/Melee/Viper.png" id="7_dg77c"]
+[ext_resource type="Texture2D" uid="uid://bfjeqaik4ljvd" path="res://Job Icons/DPS/Mage/BlackMage.png" id="11_yaehf"]
+[ext_resource type="Texture2D" uid="uid://cevt7kqnh1erf" path="res://Job Icons/DPS/Mage/Summoner.png" id="12_074og"]
+[ext_resource type="Texture2D" uid="uid://xmbcijif2vix" path="res://Job Icons/DPS/Mage/RedMage.png" id="13_cegan"]
+[ext_resource type="Texture2D" uid="uid://dosgneui10mwp" path="res://Job Icons/DPS/Mage/Pictomancer.png" id="14_82xsv"]
+[ext_resource type="Texture2D" uid="uid://c8m2gyxg35bbo" path="res://Job Icons/Healer/WhiteMage.png" id="17_0odxb"]
+[ext_resource type="Texture2D" uid="uid://cvxp6v2irg3nq" path="res://Job Icons/Healer/Scholar.png" id="18_lswn8"]
+[ext_resource type="Texture2D" uid="uid://cmv2dph7pmkao" path="res://Job Icons/Healer/Astrologian.png" id="19_a6jrf"]
+[ext_resource type="Texture2D" uid="uid://e7qy2p6xcig3" path="res://Job Icons/Healer/Sage.png" id="20_xuqvo"]
+[ext_resource type="Texture2D" uid="uid://dk43cglgqcs7e" path="res://Job Icons/Tank/Warrior.png" id="21_qsp4k"]
+[ext_resource type="Texture2D" uid="uid://bnv3hktjpfvl8" path="res://Job Icons/Tank/Paladin.png" id="22_kq58d"]
+[ext_resource type="Texture2D" uid="uid://dyxy8pfmtf0wg" path="res://Job Icons/Tank/DarkKnight.png" id="23_seu75"]
+[ext_resource type="Texture2D" uid="uid://b40sxlc1v4ypg" path="res://Job Icons/Tank/Gunbreaker.png" id="24_htxhm"]
+[ext_resource type="Texture2D" uid="uid://pnmjtpqgftgd" path="res://Job Icons/All-Rounder_Icon_1.png" id="25_0odxb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lswn8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a6jrf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xuqvo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qsp4k"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kq58d"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_seu75"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_htxhm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jq2sk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4k2k6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0rl1p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ok6jj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_facbu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b1qrp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0odxb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_come4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h8e4i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4lmeg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0cp0l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d2t1y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gngh3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0n3wm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qnost"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_1u8w0")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+offset_right = 1024.0
+offset_bottom = 576.0
+texture = ExtResource("1_ig7tw")
+
+[node name="JobIcon" type="TextureRect" parent="CanvasLayer"]
+offset_left = 349.0
+offset_top = 129.0
+offset_right = 676.0
+offset_bottom = 314.0
+texture = ExtResource("25_0odxb")
+stretch_mode = 5
+
+[node name="JobName" type="Label" parent="CanvasLayer"]
+offset_left = 348.5
+offset_top = 57.6
+offset_right = 675.5
+offset_bottom = 124.6
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "None"
+horizontal_alignment = 1
+
+[node name="DPS" type="HBoxContainer" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.95
+anchor_right = 0.5
+anchor_bottom = 0.95
+offset_left = -130.0
+offset_top = -172.0
+offset_right = 130.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 32
+
+[node name="Phys Ranged" type="GridContainer" parent="CanvasLayer/DPS"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/h_separation = -8
+theme_override_constants/v_separation = -8
+columns = 2
+
+[node name="Bard" type="Button" parent="CanvasLayer/DPS/Phys Ranged"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lswn8")
+icon = ExtResource("2_w48qg")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Machinist" type="Button" parent="CanvasLayer/DPS/Phys Ranged"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_a6jrf")
+icon = ExtResource("3_vivmo")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/DPS/Phys Ranged"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+
+[node name="Dancer" type="Button" parent="CanvasLayer/DPS/Phys Ranged"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xuqvo")
+icon = ExtResource("4_2cqfq")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Melee DPS" type="GridContainer" parent="CanvasLayer/DPS"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = -8
+theme_override_constants/v_separation = -8
+columns = 3
+
+[node name="Monk" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qsp4k")
+icon = ExtResource("2_272bh")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Dragoon" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kq58d")
+icon = ExtResource("3_5vw27")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Ninja" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_seu75")
+icon = ExtResource("4_kek77")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Samurai" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_htxhm")
+icon = ExtResource("5_4c57u")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Reaper" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jq2sk")
+icon = ExtResource("6_efxa6")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Viper" type="Button" parent="CanvasLayer/DPS/Melee DPS"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4k2k6")
+icon = ExtResource("7_dg77c")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Mages" type="GridContainer" parent="CanvasLayer/DPS"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = -8
+theme_override_constants/v_separation = -8
+columns = 2
+
+[node name="Black Mage" type="Button" parent="CanvasLayer/DPS/Mages"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0rl1p")
+icon = ExtResource("11_yaehf")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Summoner" type="Button" parent="CanvasLayer/DPS/Mages"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ok6jj")
+icon = ExtResource("12_074og")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Red Mage" type="Button" parent="CanvasLayer/DPS/Mages"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_facbu")
+icon = ExtResource("13_cegan")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Pictomancer" type="Button" parent="CanvasLayer/DPS/Mages"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_b1qrp")
+icon = ExtResource("14_82xsv")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Healers" type="GridContainer" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.5
+anchor_right = 0.1
+anchor_bottom = 0.5
+offset_top = -80.0
+offset_right = 160.0
+offset_bottom = 80.0
+grow_vertical = 2
+pivot_offset = Vector2(80, 80)
+size_flags_horizontal = 3
+theme_override_constants/h_separation = -8
+theme_override_constants/v_separation = -8
+columns = 2
+
+[node name="White Mage" type="Button" parent="CanvasLayer/Healers"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0odxb")
+icon = ExtResource("17_0odxb")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Scholar" type="Button" parent="CanvasLayer/Healers"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_come4")
+icon = ExtResource("18_lswn8")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Astrologian" type="Button" parent="CanvasLayer/Healers"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h8e4i")
+icon = ExtResource("19_a6jrf")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Sage" type="Button" parent="CanvasLayer/Healers"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4lmeg")
+icon = ExtResource("20_xuqvo")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Tanks" type="GridContainer" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.9
+anchor_top = 0.5
+anchor_right = 0.9
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -80.0
+offset_bottom = 80.0
+grow_horizontal = 0
+grow_vertical = 2
+pivot_offset = Vector2(80, 80)
+size_flags_horizontal = 3
+theme_override_constants/h_separation = -8
+theme_override_constants/v_separation = -8
+columns = 2
+
+[node name="Warrior" type="Button" parent="CanvasLayer/Tanks"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0cp0l")
+icon = ExtResource("21_qsp4k")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Paladin" type="Button" parent="CanvasLayer/Tanks"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_d2t1y")
+icon = ExtResource("22_kq58d")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Dark Knight" type="Button" parent="CanvasLayer/Tanks"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gngh3")
+icon = ExtResource("23_seu75")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Gunbreaker" type="Button" parent="CanvasLayer/Tanks"]
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0n3wm")
+icon = ExtResource("24_htxhm")
+flat = true
+script = ExtResource("3_2cqfq")
+
+[node name="Button" type="Button" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.6
+anchor_right = 0.5
+anchor_bottom = 0.6
+offset_left = -61.5
+offset_top = -15.5
+offset_right = 61.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qnost")
+text = "Randomize!"
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
